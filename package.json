@@ -1,0 +1,17 @@
+{
+  "name": "openhookscript",
+  "version": "1.0.0",
+  "description": "OpenHookScript: Generate reel hooks and a full 30-second spoken script for your niche. In simple words: enter niche, topic and audience pain; get hooks plus a word-for-word script. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "reel hook generator",
+    "reel script generator",
+    "viral hooks"
+  ]
+}
